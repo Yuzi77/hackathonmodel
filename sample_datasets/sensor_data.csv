@@ -1,0 +1,4 @@
+user_id,date,steps,active_minutes,heart_rate_avg,sleep_hours,sleep_quality
+user_001,2024-01-01,8500,65,75,7.5,4
+user_002,2024-01-01,12000,90,85,8.0,5
+user_003,2024-01-01,6000,45,70,6.5,3

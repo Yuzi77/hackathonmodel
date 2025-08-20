@@ -1,0 +1,4 @@
+user_id,age,gender,height_cm,weight_kg,activity_level,fitness_goal,body_fat_percentage,workout_duration_preference
+user_001,25,Male,175,70,Moderately Active,Weight Loss,15.5,60
+user_002,30,Female,165,60,Very Active,Endurance,22.0,45
+user_003,35,Male,180,85,Lightly Active,Muscle Gain,18.0,90

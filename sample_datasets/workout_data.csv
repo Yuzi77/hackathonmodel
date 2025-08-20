@@ -1,0 +1,6 @@
+user_id,date,exercise,muscle_group,duration_minutes,sets,reps,calories_burned,performance_rating
+user_001,2024-01-01,Push-ups,Chest,20,3,12,150,4
+user_001,2024-01-02,Running,Cardio,30,1,1,300,3
+user_002,2024-01-01,Squats,Legs,15,4,15,120,5
+user_002,2024-01-02,Cycling,Cardio,45,1,1,400,4
+user_003,2024-01-01,Bench Press,Chest,25,4,10,200,3
