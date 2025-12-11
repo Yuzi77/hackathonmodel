@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-05",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.570490",
+  "workouts": [
+    {
+      "exercise": "Suspension Pelican Push Up",
+      "target_muscle": "Chest",
+      "time": "07:00",
+      "duration_minutes": 40,
+      "completed": true,
+      "adherence_score": 0.9713284723163457,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 433,
+      "user_rating": 8
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9168663760064951,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9490722016047992,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.928677255387799,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 218
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 282
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 304
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 237
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 258
+    }
+  ],
+  "steps": {
+    "total": 7392,
+    "hourly": [
+      627,
+      218,
+      424,
+      605,
+      241,
+      212,
+      916,
+      421,
+      786,
+      935,
+      890,
+      260,
+      966,
+      670,
+      830,
+      329,
+      460,
+      651,
+      171,
+      628,
+      973,
+      812,
+      173,
+      831
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7348079265942487
+  }
+}

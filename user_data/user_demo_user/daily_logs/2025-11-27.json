@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-27",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.351482",
+  "workouts": [
+    {
+      "exercise": "Double Kettlebell Dragon Flag",
+      "target_muscle": "Abdominals",
+      "time": "18:00",
+      "duration_minutes": 55,
+      "completed": true,
+      "adherence_score": 0.8369507987927212,
+      "intensity": 8,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 371,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9606643089185141,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9241395919537411,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8573185879954529,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 367
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 305
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 347
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 221
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 230
+    }
+  ],
+  "steps": {
+    "total": 11035,
+    "hourly": [
+      966,
+      290,
+      296,
+      109,
+      372,
+      714,
+      394,
+      483,
+      702,
+      978,
+      100,
+      731,
+      637,
+      680,
+      901,
+      601,
+      390,
+      790,
+      179,
+      268,
+      808,
+      553,
+      888,
+      561
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8885421783940097
+  }
+}

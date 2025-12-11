@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-28",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.871263",
+  "workouts": [
+    {
+      "exercise": "Clubbell Alternating Inside Pendulum to Inside Pullover",
+      "target_muscle": "Back",
+      "time": "18:00",
+      "duration_minutes": 57,
+      "completed": false,
+      "adherence_score": 0.7570220874127993,
+      "intensity": 6,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 449,
+      "user_rating": 8
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8840679830836214,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8620636443321237,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9682265355648023,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 239
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 257
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 380
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 244
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 278
+    }
+  ],
+  "steps": {
+    "total": 8704,
+    "hourly": [
+      597,
+      490,
+      949,
+      455,
+      941,
+      457,
+      169,
+      730,
+      995,
+      224,
+      319,
+      195,
+      276,
+      642,
+      597,
+      544,
+      787,
+      444,
+      206,
+      599,
+      552,
+      162,
+      297,
+      875
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7661616783554912
+  }
+}

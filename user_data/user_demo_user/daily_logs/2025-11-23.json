@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-23",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.232063",
+  "workouts": [
+    {
+      "exercise": "Ring Side Plank Reach Through",
+      "target_muscle": "Abdominals",
+      "time": "08:00",
+      "duration_minutes": 54,
+      "completed": false,
+      "adherence_score": 0.7577560394518332,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 390,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.88407710345966,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9553700046922684,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8954725850051602,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 276
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 207
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 314
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 360
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 206
+    }
+  ],
+  "steps": {
+    "total": 11254,
+    "hourly": [
+      133,
+      235,
+      831,
+      406,
+      970,
+      482,
+      785,
+      983,
+      261,
+      402,
+      529,
+      721,
+      207,
+      640,
+      849,
+      444,
+      788,
+      153,
+      956,
+      480,
+      776,
+      620,
+      298,
+      241
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7976322690524318
+  }
+}

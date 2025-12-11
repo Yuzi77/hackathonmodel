@@ -1,0 +1,48 @@
+{
+  "user_id": "simulation_user",
+  "created_at": "2025-12-10T03:51:07.984856",
+  "learning_data": {
+    "workout_preferences": {
+      "preferred_times": [
+        "19:00",
+        "07:00",
+        "08:00",
+        "18:00"
+      ],
+      "completion_rate_by_time": {
+        "evening": 0.7175840286757398,
+        "morning": 0.752193536361401
+      },
+      "preferred_duration": 45,
+      "preferred_types": []
+    },
+    "diet_patterns": {
+      "meal_timing_consistency": 0.16201476873674928,
+      "macro_adherence": 0.8199038882114522,
+      "preferred_foods": [],
+      "hunger_peaks": []
+    },
+    "hydration_patterns": {
+      "avg_daily_intake": 1.3118816212340743,
+      "drinking_times": [
+        "09:00",
+        "12:00",
+        "15:00",
+        "18:00",
+        "21:00"
+      ],
+      "reminder_response_rate": 0.0
+    },
+    "step_patterns": {
+      "avg_daily_steps": 9194,
+      "peak_activity_hours": [
+        12,
+        10,
+        9
+      ],
+      "sedentary_hours": []
+    }
+  },
+  "total_days_tracked": 21,
+  "last_updated": "2025-12-10T03:51:09.216980"
+}

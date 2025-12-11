@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-22",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.701057",
+  "workouts": [
+    {
+      "exercise": "Single Arm Kettlebell Overhead Contralateral Cossack Squat",
+      "target_muscle": "Quadriceps",
+      "time": "07:00",
+      "duration_minutes": 58,
+      "completed": true,
+      "adherence_score": 0.841288843057314,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 444,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9486919643998196,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8578537318108715,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9360608023476086,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 335
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 240
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 312
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 233
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 239
+    }
+  ],
+  "steps": {
+    "total": 8128,
+    "hourly": [
+      138,
+      800,
+      263,
+      266,
+      299,
+      718,
+      253,
+      625,
+      527,
+      707,
+      486,
+      750,
+      294,
+      154,
+      897,
+      308,
+      886,
+      358,
+      272,
+      627,
+      482,
+      929,
+      285,
+      308
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7741044298444024
+  }
+}

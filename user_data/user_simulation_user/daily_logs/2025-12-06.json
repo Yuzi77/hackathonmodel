@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-06",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.082079",
+  "workouts": [
+    {
+      "exercise": "Plate Overhead Alternating Curtsy Lunge",
+      "target_muscle": "Quadriceps",
+      "time": "19:00",
+      "duration_minutes": 48,
+      "completed": true,
+      "adherence_score": 0.8827203087579985,
+      "intensity": 7,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 415,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.984445343140241,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8599597310404958,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9447009035437958,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 355
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 317
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 296
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 392
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 288
+    }
+  ],
+  "steps": {
+    "total": 7463,
+    "hourly": [
+      573,
+      902,
+      721,
+      276,
+      883,
+      297,
+      283,
+      733,
+      846,
+      441,
+      929,
+      871,
+      673,
+      399,
+      257,
+      232,
+      550,
+      131,
+      736,
+      980,
+      132,
+      542,
+      567,
+      510
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7006167326422533
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-03",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.005556",
+  "workouts": [
+    {
+      "exercise": "Battle Rope Alternating Reverse Lunge Alternating Wave ",
+      "target_muscle": "Quadriceps",
+      "time": "07:00",
+      "duration_minutes": 57,
+      "completed": true,
+      "adherence_score": 0.8132912796640066,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 444,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.890411878916105,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9047278976321121,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8949460979490603,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 389
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 358
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 293
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 293
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 266
+    }
+  ],
+  "steps": {
+    "total": 9508,
+    "hourly": [
+      661,
+      494,
+      155,
+      753,
+      886,
+      193,
+      602,
+      860,
+      729,
+      485,
+      688,
+      702,
+      746,
+      441,
+      526,
+      857,
+      575,
+      863,
+      392,
+      749,
+      274,
+      804,
+      983,
+      971
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7872521782809564
+  }
+}

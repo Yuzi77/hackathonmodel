@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-05",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.052687",
+  "workouts": [
+    {
+      "exercise": "Barbell Good Morning",
+      "target_muscle": "Back",
+      "time": "18:00",
+      "duration_minutes": 54,
+      "completed": true,
+      "adherence_score": 0.9783200822410083,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 353,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8629528941908029,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8899107565353747,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9936758824092041,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 248
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 284
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 260
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 252
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 297
+    }
+  ],
+  "steps": {
+    "total": 12938,
+    "hourly": [
+      410,
+      532,
+      742,
+      389,
+      747,
+      823,
+      636,
+      842,
+      337,
+      217,
+      641,
+      357,
+      762,
+      639,
+      720,
+      888,
+      558,
+      609,
+      100,
+      927,
+      180,
+      257,
+      817,
+      250
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8289329307402464
+  }
+}

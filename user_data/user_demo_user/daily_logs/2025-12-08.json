@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-08",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.667300",
+  "workouts": [
+    {
+      "exercise": "Parallette Freestanding Handstand",
+      "target_muscle": "Shoulders",
+      "time": "07:00",
+      "duration_minutes": 57,
+      "completed": false,
+      "adherence_score": 0.7984927000334168,
+      "intensity": 6,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 414,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9686688341905887,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9607768001238667,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9627774678419841,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 396
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 344
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 217
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 249
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 206
+    }
+  ],
+  "steps": {
+    "total": 9249,
+    "hourly": [
+      570,
+      367,
+      286,
+      468,
+      659,
+      109,
+      162,
+      703,
+      211,
+      837,
+      904,
+      377,
+      248,
+      241,
+      853,
+      522,
+      561,
+      671,
+      575,
+      369,
+      468,
+      675,
+      796,
+      900
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7701744905042076
+  }
+}

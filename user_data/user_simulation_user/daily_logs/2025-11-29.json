@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-29",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.899748",
+  "workouts": [
+    {
+      "exercise": "Single Arm Kettlebell Outside Snatch",
+      "target_muscle": "Glutes",
+      "time": "18:00",
+      "duration_minutes": 58,
+      "completed": true,
+      "adherence_score": 0.9763683248508328,
+      "intensity": 7,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 425,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8740512073743185,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9507370691870104,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8501552555186157,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 263
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 298
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 223
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 321
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 268
+    }
+  ],
+  "steps": {
+    "total": 12365,
+    "hourly": [
+      696,
+      818,
+      486,
+      645,
+      965,
+      500,
+      994,
+      489,
+      427,
+      967,
+      301,
+      114,
+      272,
+      554,
+      940,
+      493,
+      290,
+      190,
+      314,
+      471,
+      305,
+      662,
+      486,
+      781
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7045741324483147
+  }
+}

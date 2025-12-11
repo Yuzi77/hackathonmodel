@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-10",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.193553",
+  "workouts": [
+    {
+      "exercise": "Double Kettlebell Seesaw Sots Press",
+      "target_muscle": "Shoulders",
+      "time": "08:00",
+      "duration_minutes": 57,
+      "completed": true,
+      "adherence_score": 0.9843261406207591,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 390,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9402422500556934,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9680354081466994,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9671597428009813,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 338
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 320
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 239
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 208
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 291
+    }
+  ],
+  "steps": {
+    "total": 11371,
+    "hourly": [
+      387,
+      719,
+      622,
+      204,
+      627,
+      475,
+      779,
+      167,
+      118,
+      987,
+      941,
+      263,
+      871,
+      149,
+      245,
+      819,
+      468,
+      812,
+      598,
+      525,
+      800,
+      860,
+      158,
+      602
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8690665260288704
+  }
+}

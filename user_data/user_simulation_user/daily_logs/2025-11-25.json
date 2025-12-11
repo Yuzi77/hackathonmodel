@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-25",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.777222",
+  "workouts": [
+    {
+      "exercise": "Miniband Ankle In and Out Jump Squat",
+      "target_muscle": "Abductors",
+      "time": "19:00",
+      "duration_minutes": 52,
+      "completed": true,
+      "adherence_score": 0.9000661309382842,
+      "intensity": 6,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 407,
+      "user_rating": 8
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9675048870176152,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9808679160757272,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9354332271838617,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 347
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 391
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 321
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 249
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 258
+    }
+  ],
+  "steps": {
+    "total": 10988,
+    "hourly": [
+      415,
+      367,
+      350,
+      960,
+      583,
+      589,
+      686,
+      856,
+      247,
+      478,
+      220,
+      397,
+      621,
+      419,
+      644,
+      899,
+      144,
+      931,
+      714,
+      332,
+      259,
+      613,
+      317,
+      463
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.9244766358747073
+  }
+}

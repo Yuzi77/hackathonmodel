@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-06",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.600628",
+  "workouts": [
+    {
+      "exercise": "Bar Straddle Front Lever Pull Up",
+      "target_muscle": "Back",
+      "time": "18:00",
+      "duration_minutes": 46,
+      "completed": true,
+      "adherence_score": 0.9928982327833438,
+      "intensity": 6,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 311,
+      "user_rating": 8
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8793985524021021,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8711711997987817,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9036296520003883,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 231
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 290
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 387
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 256
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 294
+    }
+  ],
+  "steps": {
+    "total": 9809,
+    "hourly": [
+      783,
+      991,
+      643,
+      832,
+      155,
+      385,
+      537,
+      154,
+      315,
+      230,
+      562,
+      933,
+      451,
+      120,
+      660,
+      193,
+      670,
+      320,
+      407,
+      963,
+      664,
+      557,
+      596,
+      956
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.733381308261083
+  }
+}

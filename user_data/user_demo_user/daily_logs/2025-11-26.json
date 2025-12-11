@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-26",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.321343",
+  "workouts": [
+    {
+      "exercise": "Single Arm Barbell Overhead Bulgarian Split Squat ",
+      "target_muscle": "Quadriceps",
+      "time": "08:00",
+      "duration_minutes": 56,
+      "completed": true,
+      "adherence_score": 0.865369916383313,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 373,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.961554206717065,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.904537559874407,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9837990628556296,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 393
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 202
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 263
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 337
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 287
+    }
+  ],
+  "steps": {
+    "total": 11217,
+    "hourly": [
+      525,
+      116,
+      957,
+      331,
+      543,
+      877,
+      634,
+      396,
+      683,
+      670,
+      277,
+      292,
+      701,
+      325,
+      846,
+      764,
+      853,
+      596,
+      110,
+      786,
+      968,
+      633,
+      249,
+      598
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7628208848174729
+  }
+}

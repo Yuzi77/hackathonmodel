@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-22",
+  "user_id": "test_user",
+  "timestamp": "2025-12-10T00:43:12.459126",
+  "workouts": [
+    {
+      "exercise": "Landmine V Grip Tall Kneeling Chest Press",
+      "target_muscle": "Chest",
+      "time": "19:00",
+      "duration_minutes": 35,
+      "completed": true,
+      "adherence_score": 0.9193276676169098,
+      "intensity": 8,
+      "heart_rate_avg": 146.25,
+      "calories_burned": 368,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.90955894106724,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.979823620076575,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8683676543408458,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 306
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 243
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 315
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 220
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 247
+    }
+  ],
+  "steps": {
+    "total": 11835,
+    "hourly": [
+      767,
+      850,
+      821,
+      418,
+      183,
+      299,
+      288,
+      841,
+      124,
+      405,
+      416,
+      910,
+      535,
+      586,
+      762,
+      620,
+      643,
+      698,
+      913,
+      579,
+      349,
+      925,
+      138,
+      610
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7786806542615922
+  }
+}

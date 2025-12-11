@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-27",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.840524",
+  "workouts": [
+    {
+      "exercise": "Bodyweight Archer Push Up",
+      "target_muscle": "Chest",
+      "time": "07:00",
+      "duration_minutes": 54,
+      "completed": true,
+      "adherence_score": 0.9638318044534918,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 304,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.877573941263091,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9473747169395613,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8964024717842621,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 312
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 358
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 259
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 323
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 215
+    }
+  ],
+  "steps": {
+    "total": 9326,
+    "hourly": [
+      608,
+      344,
+      766,
+      798,
+      400,
+      382,
+      758,
+      571,
+      412,
+      391,
+      636,
+      170,
+      483,
+      780,
+      679,
+      732,
+      243,
+      478,
+      226,
+      126,
+      725,
+      835,
+      141,
+      179
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8618560415608295
+  }
+}

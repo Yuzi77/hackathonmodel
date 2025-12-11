@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-20",
+  "user_id": "test_user",
+  "timestamp": "2025-12-10T00:43:12.386663",
+  "workouts": [
+    {
+      "exercise": "Slider Alternating Reach Push Up",
+      "target_muscle": "Chest",
+      "time": "18:00",
+      "duration_minutes": 58,
+      "completed": true,
+      "adherence_score": 0.9774785971726663,
+      "intensity": 8,
+      "heart_rate_avg": 146.25,
+      "calories_burned": 359,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8845000843795676,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8969916599298616,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9009592438490507,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 391
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 300
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 237
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 319
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 289
+    }
+  ],
+  "steps": {
+    "total": 10263,
+    "hourly": [
+      947,
+      925,
+      990,
+      508,
+      973,
+      573,
+      974,
+      448,
+      277,
+      672,
+      425,
+      496,
+      664,
+      660,
+      299,
+      816,
+      715,
+      650,
+      354,
+      280,
+      956,
+      993,
+      560,
+      454
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.9075376742729078
+  }
+}

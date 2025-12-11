@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-02",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.476701",
+  "workouts": [
+    {
+      "exercise": "Double Kettlebell Push Up to L Sit",
+      "target_muscle": "Chest",
+      "time": "08:00",
+      "duration_minutes": 37,
+      "completed": true,
+      "adherence_score": 0.8135774704705079,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 309,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.953050028471099,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9127335980899982,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.894004444502013,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 308
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 305
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 316
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 315
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 241
+    }
+  ],
+  "steps": {
+    "total": 12536,
+    "hourly": [
+      476,
+      388,
+      674,
+      659,
+      286,
+      424,
+      762,
+      227,
+      954,
+      255,
+      587,
+      695,
+      926,
+      240,
+      732,
+      672,
+      873,
+      258,
+      961,
+      247,
+      391,
+      922,
+      486,
+      933
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7484747548246695
+  }
+}

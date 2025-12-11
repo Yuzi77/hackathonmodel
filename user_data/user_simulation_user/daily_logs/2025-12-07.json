@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-07",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.103408",
+  "workouts": [
+    {
+      "exercise": "Double Kettlebell Clean to Thruster",
+      "target_muscle": "Shoulders",
+      "time": "07:00",
+      "duration_minutes": 59,
+      "completed": true,
+      "adherence_score": 0.8210457334511638,
+      "intensity": 6,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 357,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8517338605456348,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8647378946233282,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9683991693451592,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 386
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 313
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 248
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 248
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 261
+    }
+  ],
+  "steps": {
+    "total": 9003,
+    "hourly": [
+      944,
+      233,
+      458,
+      805,
+      437,
+      691,
+      519,
+      898,
+      163,
+      301,
+      368,
+      490,
+      104,
+      609,
+      292,
+      562,
+      993,
+      968,
+      501,
+      398,
+      415,
+      465,
+      789,
+      926
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7539180997474679
+  }
+}

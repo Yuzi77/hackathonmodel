@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-20",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.638527",
+  "workouts": [
+    {
+      "exercise": "Bodyweight Push Up to Alternating Kick Through",
+      "target_muscle": "Chest",
+      "time": "19:00",
+      "duration_minutes": 39,
+      "completed": true,
+      "adherence_score": 0.8040611703375075,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 358,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9668031031808412,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9119497684598188,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8626918956384877,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 358
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 278
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 337
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 394
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 210
+    }
+  ],
+  "steps": {
+    "total": 11828,
+    "hourly": [
+      553,
+      227,
+      294,
+      788,
+      511,
+      764,
+      997,
+      620,
+      981,
+      439,
+      573,
+      397,
+      658,
+      591,
+      706,
+      189,
+      910,
+      377,
+      347,
+      989,
+      371,
+      606,
+      411,
+      207
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8545365175486725
+  }
+}

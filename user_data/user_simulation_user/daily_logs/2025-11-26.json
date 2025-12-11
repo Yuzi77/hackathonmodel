@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-26",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.808056",
+  "workouts": [
+    {
+      "exercise": "Single Arm Dumbbell Overhead Carry",
+      "target_muscle": "Shoulders",
+      "time": "07:00",
+      "duration_minutes": 59,
+      "completed": true,
+      "adherence_score": 0.8205210970464971,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 326,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9400446556871717,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.856145962610055,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.870775706781346,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 216
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 219
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 255
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 351
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 262
+    }
+  ],
+  "steps": {
+    "total": 8487,
+    "hourly": [
+      111,
+      805,
+      207,
+      398,
+      840,
+      963,
+      611,
+      659,
+      139,
+      446,
+      732,
+      574,
+      795,
+      528,
+      300,
+      830,
+      704,
+      331,
+      766,
+      655,
+      917,
+      703,
+      859,
+      842
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.9087675193725213
+  }
+}

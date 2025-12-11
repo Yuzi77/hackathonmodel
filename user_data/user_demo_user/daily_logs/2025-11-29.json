@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-29",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.403855",
+  "workouts": [
+    {
+      "exercise": "Ring Tuck Front Lever Pull Up",
+      "target_muscle": "Back",
+      "time": "07:00",
+      "duration_minutes": 51,
+      "completed": false,
+      "adherence_score": 0.7612648627214149,
+      "intensity": 8,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 335,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9680996342538848,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.978692132464891,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9872501880513334,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 263
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 264
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 278
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 345
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 278
+    }
+  ],
+  "steps": {
+    "total": 7339,
+    "hourly": [
+      340,
+      599,
+      549,
+      564,
+      154,
+      871,
+      360,
+      402,
+      662,
+      679,
+      102,
+      821,
+      526,
+      974,
+      394,
+      558,
+      382,
+      955,
+      221,
+      369,
+      176,
+      203,
+      719,
+      812
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7773819867952978
+  }
+}

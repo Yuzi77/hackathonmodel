@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-21",
+  "user_id": "test_user",
+  "timestamp": "2025-12-10T00:43:12.423656",
+  "workouts": [
+    {
+      "exercise": "Trap Bar Deficit Deadlift",
+      "target_muscle": "Back",
+      "time": "18:00",
+      "duration_minutes": 57,
+      "completed": false,
+      "adherence_score": 0.789191264981905,
+      "intensity": 6,
+      "heart_rate_avg": 146.25,
+      "calories_burned": 319,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9400141152580321,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9076516440330049,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9308072264640002,
+      "calories": 824,
+      "protein": 72,
+      "carbs": 61,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 375
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 372
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 247
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 231
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 232
+    }
+  ],
+  "steps": {
+    "total": 12335,
+    "hourly": [
+      839,
+      638,
+      419,
+      995,
+      519,
+      282,
+      690,
+      537,
+      143,
+      881,
+      511,
+      773,
+      934,
+      656,
+      706,
+      915,
+      316,
+      613,
+      333,
+      804,
+      203,
+      387,
+      464,
+      860
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7869314987313366
+  }
+}

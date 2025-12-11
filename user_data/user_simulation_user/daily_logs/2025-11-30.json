@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-30",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.931492",
+  "workouts": [
+    {
+      "exercise": "Single Arm Clubbell Side Flag Press",
+      "target_muscle": "Shoulders",
+      "time": "07:00",
+      "duration_minutes": 37,
+      "completed": false,
+      "adherence_score": 0.7848950071326557,
+      "intensity": 6,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 412,
+      "user_rating": 10
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9367223389831856,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8935744113515267,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9435702882123999,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 284
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 395
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 373
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 208
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 282
+    }
+  ],
+  "steps": {
+    "total": 10243,
+    "hourly": [
+      143,
+      194,
+      898,
+      459,
+      759,
+      236,
+      178,
+      306,
+      568,
+      912,
+      828,
+      102,
+      915,
+      619,
+      172,
+      186,
+      529,
+      212,
+      517,
+      449,
+      286,
+      939,
+      923,
+      340
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7746798144682403
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-03",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.510175",
+  "workouts": [
+    {
+      "exercise": "Barbell Split Clean",
+      "target_muscle": "Glutes",
+      "time": "18:00",
+      "duration_minutes": 44,
+      "completed": true,
+      "adherence_score": 0.9731993343502067,
+      "intensity": 6,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 394,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.853807657930792,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8801749336812494,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9667758664498205,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 261
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 336
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 365
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 390
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 296
+    }
+  ],
+  "steps": {
+    "total": 12995,
+    "hourly": [
+      752,
+      708,
+      938,
+      511,
+      593,
+      748,
+      257,
+      698,
+      698,
+      814,
+      914,
+      768,
+      591,
+      959,
+      715,
+      532,
+      584,
+      883,
+      821,
+      403,
+      548,
+      758,
+      263,
+      919
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8224857449399376
+  }
+}

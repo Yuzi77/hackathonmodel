@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-07",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.633659",
+  "workouts": [
+    {
+      "exercise": "Ring Full Front Lever",
+      "target_muscle": "Abdominals",
+      "time": "08:00",
+      "duration_minutes": 51,
+      "completed": true,
+      "adherence_score": 0.9128761880642157,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 396,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8928689627732977,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9565472131477017,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9379258527988816,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 210
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 296
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 365
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 295
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 203
+    }
+  ],
+  "steps": {
+    "total": 11455,
+    "hourly": [
+      943,
+      616,
+      449,
+      838,
+      950,
+      862,
+      114,
+      988,
+      832,
+      834,
+      251,
+      679,
+      682,
+      454,
+      656,
+      316,
+      101,
+      419,
+      702,
+      708,
+      716,
+      664,
+      315,
+      787
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8788432611296535
+  }
+}

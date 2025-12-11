@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-02",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.990485",
+  "workouts": [
+    {
+      "exercise": "Double Dumbbell Hang Split Clean",
+      "target_muscle": "Quadriceps",
+      "time": "07:00",
+      "duration_minutes": 41,
+      "completed": true,
+      "adherence_score": 0.8368959220231504,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 336,
+      "user_rating": 8
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9250545402973909,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9145328379786057,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9306533564833812,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 362
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 266
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 253
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 392
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 248
+    }
+  ],
+  "steps": {
+    "total": 12591,
+    "hourly": [
+      119,
+      320,
+      857,
+      880,
+      488,
+      668,
+      829,
+      449,
+      653,
+      628,
+      871,
+      804,
+      316,
+      122,
+      501,
+      670,
+      956,
+      915,
+      873,
+      957,
+      784,
+      329,
+      617,
+      443
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8958814997906248
+  }
+}

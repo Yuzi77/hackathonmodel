@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-21",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.200110",
+  "workouts": [
+    {
+      "exercise": "Bodyweight Single Arm Contralateral Single Leg Push Up",
+      "target_muscle": "Chest",
+      "time": "19:00",
+      "duration_minutes": 37,
+      "completed": true,
+      "adherence_score": 0.9614241767010501,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 324,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9982795539306966,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9979567330837924,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9237254719487196,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 316
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 280
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 390
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 286
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 201
+    }
+  ],
+  "steps": {
+    "total": 9839,
+    "hourly": [
+      985,
+      147,
+      697,
+      235,
+      166,
+      253,
+      509,
+      461,
+      383,
+      716,
+      451,
+      687,
+      805,
+      330,
+      514,
+      245,
+      737,
+      741,
+      725,
+      484,
+      297,
+      682,
+      148,
+      161
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8518511568907563
+  }
+}

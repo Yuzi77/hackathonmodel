@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-24",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.262797",
+  "workouts": [
+    {
+      "exercise": "Ring Handstand",
+      "target_muscle": "Shoulders",
+      "time": "08:00",
+      "duration_minutes": 35,
+      "completed": true,
+      "adherence_score": 0.8539840877604805,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 331,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8616575838622332,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8532275430599816,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9586238216744031,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 315
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 323
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 356
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 369
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 248
+    }
+  ],
+  "steps": {
+    "total": 8416,
+    "hourly": [
+      959,
+      651,
+      304,
+      585,
+      946,
+      360,
+      778,
+      620,
+      839,
+      884,
+      262,
+      767,
+      365,
+      722,
+      999,
+      572,
+      824,
+      809,
+      922,
+      860,
+      999,
+      492,
+      901,
+      911
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7549698786228305
+  }
+}

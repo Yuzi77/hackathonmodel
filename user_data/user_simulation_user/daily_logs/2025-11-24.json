@@ -1,0 +1,108 @@
+{
+  "date": "2025-11-24",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:08.754411",
+  "workouts": [
+    {
+      "exercise": "Trap Bar Suitcase Carry",
+      "target_muscle": "Forearms",
+      "time": "18:00",
+      "duration_minutes": 35,
+      "completed": false,
+      "adherence_score": 0.7773939051403338,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 306,
+      "user_rating": 6
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.968122176865355,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9328237424786547,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9308013106434293,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 393
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 399
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 256
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 266
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 270
+    }
+  ],
+  "steps": {
+    "total": 12518,
+    "hourly": [
+      841,
+      948,
+      491,
+      783,
+      879,
+      244,
+      908,
+      121,
+      788,
+      721,
+      882,
+      524,
+      386,
+      736,
+      506,
+      228,
+      212,
+      694,
+      254,
+      239,
+      858,
+      921,
+      645,
+      997
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7435776795231256
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-01",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.460739",
+  "workouts": [
+    {
+      "exercise": "Barbell Squat Clean to Overhead Press",
+      "target_muscle": "Shoulders",
+      "time": "08:00",
+      "duration_minutes": 42,
+      "completed": true,
+      "adherence_score": 0.8223195189971952,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 300,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9197273635044153,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9295518822878326,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.901612509091845,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 277
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 232
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 357
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 251
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 278
+    }
+  ],
+  "steps": {
+    "total": 10662,
+    "hourly": [
+      537,
+      433,
+      622,
+      968,
+      163,
+      629,
+      920,
+      427,
+      563,
+      761,
+      264,
+      220,
+      655,
+      867,
+      606,
+      935,
+      800,
+      939,
+      672,
+      434,
+      563,
+      913,
+      341,
+      853
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8844848378101946
+  }
+}

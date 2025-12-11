@@ -1,0 +1,106 @@
+{
+  "date": "2025-11-20",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-10T00:05:07.941844",
+  "workouts": [
+    {
+      "exercise": "Ring Front Lever Pull to Inverted Hang",
+      "time": "19:00",
+      "duration_minutes": 48,
+      "completed": true,
+      "adherence_score": 0.9162662043483915,
+      "intensity": 8,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 418
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.8797290057457362,
+      "calories": 813,
+      "protein": 71,
+      "carbs": 61,
+      "fat": 31
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9290586062234306,
+      "calories": 813,
+      "protein": 71,
+      "carbs": 61,
+      "fat": 31
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9137595309305792,
+      "calories": 813,
+      "protein": 71,
+      "carbs": 61,
+      "fat": 31
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 384
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 309
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 267
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 256
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 208
+    }
+  ],
+  "steps": {
+    "total": 12950,
+    "hourly": [
+      650,
+      530,
+      699,
+      938,
+      649,
+      117,
+      786,
+      863,
+      752,
+      783,
+      696,
+      563,
+      917,
+      342,
+      272,
+      479,
+      306,
+      589,
+      452,
+      822,
+      780,
+      342,
+      143,
+      964
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8529227212593697
+  }
+}

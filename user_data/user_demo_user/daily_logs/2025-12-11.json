@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-11",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.753353",
+  "workouts": [
+    {
+      "exercise": "Single Arm Barbell Kneeling Rollout",
+      "target_muscle": "Abdominals",
+      "time": "07:00",
+      "duration_minutes": 42,
+      "completed": true,
+      "adherence_score": 0.8037723638407365,
+      "intensity": 7,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 390,
+      "user_rating": 7
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9047415122876964,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.8710219947989214,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8959569183488468,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 222
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 219
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 249
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 393
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 230
+    }
+  ],
+  "steps": {
+    "total": 7824,
+    "hourly": [
+      368,
+      137,
+      520,
+      323,
+      629,
+      680,
+      881,
+      140,
+      151,
+      880,
+      357,
+      554,
+      817,
+      352,
+      159,
+      179,
+      460,
+      380,
+      541,
+      397,
+      396,
+      790,
+      901,
+      765
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.8509117272954548
+  }
+}

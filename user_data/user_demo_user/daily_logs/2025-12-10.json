@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-10",
+  "user_id": "demo_user",
+  "timestamp": "2025-12-11T14:18:16.721211",
+  "workouts": [
+    {
+      "exercise": "Ring Pseudo Planche Push Up",
+      "target_muscle": "Chest",
+      "time": "08:00",
+      "duration_minutes": 53,
+      "completed": true,
+      "adherence_score": 0.9955959132470253,
+      "intensity": 8,
+      "heart_rate_avg": 149.25,
+      "calories_burned": 349,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9415568486079163,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9845054441416479,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9100437133996311,
+      "calories": 845,
+      "protein": 73,
+      "carbs": 63,
+      "fat": 32
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 353
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 311
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 235
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 342
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 231
+    }
+  ],
+  "steps": {
+    "total": 9813,
+    "hourly": [
+      324,
+      183,
+      988,
+      559,
+      882,
+      895,
+      473,
+      357,
+      261,
+      514,
+      164,
+      126,
+      683,
+      448,
+      871,
+      987,
+      726,
+      120,
+      455,
+      111,
+      949,
+      433,
+      965,
+      418
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.7935104265114752
+  }
+}

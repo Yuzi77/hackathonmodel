@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-09",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.164275",
+  "workouts": [
+    {
+      "exercise": "Plate Overhead Alternating Step Up",
+      "target_muscle": "Quadriceps",
+      "time": "08:00",
+      "duration_minutes": 35,
+      "completed": false,
+      "adherence_score": 0.7916225130636377,
+      "intensity": 8,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 359,
+      "user_rating": 8
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9047680225675935,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9534547882692855,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.9315911712308276,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 254
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 388
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 246
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 230
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 227
+    }
+  ],
+  "steps": {
+    "total": 8992,
+    "hourly": [
+      211,
+      276,
+      730,
+      825,
+      112,
+      691,
+      399,
+      307,
+      566,
+      225,
+      751,
+      445,
+      553,
+      334,
+      990,
+      476,
+      101,
+      312,
+      552,
+      929,
+      630,
+      432,
+      448,
+      914
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.9432349770332309
+  }
+}

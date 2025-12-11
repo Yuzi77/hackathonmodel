@@ -1,0 +1,108 @@
+{
+  "date": "2025-12-08",
+  "user_id": "simulation_user",
+  "timestamp": "2025-12-10T03:51:09.132506",
+  "workouts": [
+    {
+      "exercise": "Single Arm Barbell Suitcase Carry",
+      "target_muscle": "Forearms",
+      "time": "19:00",
+      "duration_minutes": 52,
+      "completed": true,
+      "adherence_score": 0.9740230318675239,
+      "intensity": 6,
+      "heart_rate_avg": 144.0,
+      "calories_burned": 314,
+      "user_rating": 9
+    }
+  ],
+  "meals": [
+    {
+      "type": "breakfast",
+      "time": "08:00",
+      "planned_time": "08:00",
+      "adherence_to_plan": 0.9947723187501205,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "lunch",
+      "time": "13:00",
+      "planned_time": "13:00",
+      "adherence_to_plan": 0.9337244441321,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    },
+    {
+      "type": "dinner",
+      "time": "19:30",
+      "planned_time": "19:00",
+      "adherence_to_plan": 0.8750635547479855,
+      "calories": 561,
+      "protein": 49,
+      "carbs": 42,
+      "fat": 21
+    }
+  ],
+  "water_intake": [
+    {
+      "time": "09:00",
+      "amount_ml": 383
+    },
+    {
+      "time": "12:00",
+      "amount_ml": 329
+    },
+    {
+      "time": "15:00",
+      "amount_ml": 369
+    },
+    {
+      "time": "18:00",
+      "amount_ml": 398
+    },
+    {
+      "time": "21:00",
+      "amount_ml": 276
+    }
+  ],
+  "steps": {
+    "total": 10803,
+    "hourly": [
+      924,
+      374,
+      672,
+      953,
+      620,
+      913,
+      767,
+      120,
+      627,
+      893,
+      758,
+      702,
+      131,
+      160,
+      302,
+      372,
+      525,
+      498,
+      864,
+      697,
+      515,
+      600,
+      336,
+      407
+    ]
+  },
+  "sleep": {
+    "start_time": "23:00",
+    "end_time": "07:00",
+    "duration_hours": 8.0,
+    "quality_score": 0.854104140131488
+  }
+}
